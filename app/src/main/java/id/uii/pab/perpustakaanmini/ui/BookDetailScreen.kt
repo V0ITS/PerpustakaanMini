@@ -36,7 +36,7 @@ fun BookDetailScreen(
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .padding(16.dp)) { TextButton(onClick = onBack) { Text("Back(<-)")
+            .padding(16.dp)) { TextButton(onClick = onBack) { Text("Back")
         }
         Spacer(modifier = Modifier.height(8.dp))
         if (book == null) {
