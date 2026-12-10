@@ -1,3 +1,3 @@
-- Layar yang dibuat: Daftar Buku dan Detail Buku
-- File UI: BookListScreen.kt, BookDetailScreen.kt, MainActivity.kt
-- File ViewModel: BookViewModel.kt dan Repository: BookRepository.kt
+- Layar yang dibuat: Layar Daftar Buku (BookListScreen) untuk menampilkan katalog buku dan Layar Detail Buku (BookDetailScreen) untuk menampilkan detail informasi buku.
+- File UI: BookListScreen.kt, BookDetailScreen.kt, dan MainActivity.kt sebagai navigasi dan antarmuka utama pengguna.
+- File ViewModel & Repository: BookViewModel.kt untuk manajemen state serta BookRepository.kt dan BookData.kt untuk penyediaan sumber data buku secara lokal.
